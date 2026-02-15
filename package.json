@@ -1,0 +1,10 @@
+{
+  "name": "doc-gen",
+  "private": true,
+  "packageManager": "pnpm@9.12.0",
+  "scripts": {
+    "dev:backend": "pnpm --filter @doc-gen/backend dev",
+    "dev:frontend": "pnpm --filter @doc-gen/frontend dev",
+    "dev": "pnpm -r --parallel dev"
+  }
+}
